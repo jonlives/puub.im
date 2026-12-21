@@ -325,7 +325,7 @@
     </svg>
 
     <section class="inner-frame">
-      <div class="title-rune">Us-tyme</div>
+      <div class="title-rune">Us-tyme Horologium</div>
 
       <!-- Main Countdown / Active Proclamation -->
       <h1 id="proclamation" class="proclamation" aria-live="polite">
@@ -404,19 +404,19 @@
         if (cycleDay >= 0 && cycleDay < ACTIVE_DAYS) {
           // Active state: Friday through Thursday inclusive (7 days)
           document.body.classList.add('is-active');
-          proclamationEl.innerHTML = "'Tis <em>Us-tyme</em>!";
+          proclamationEl.innerHTML = "'Tis <em>*Us*-tyme</em>!";
         } else {
           // Inactive state: cycleDay 7..13
           document.body.classList.remove('is-active');
           const displayDays = 13 - cycleDay;
 
           if (displayDays === 0) {
-            proclamationEl.innerHTML = "'Tis now None more days until <em>Us</em>-tyme!";
+            proclamationEl.innerHTML = "'Tis now None more dayseseses until <em>*Us*-tyme</em>!";
           } else if (displayDays === 1) {
-            proclamationEl.innerHTML = "Püübims! 'Tis still 1 day until <em>Us</em>-tyme!";
+            proclamationEl.innerHTML = "Püübims! 'Tis still<br> 1 daysie until<br> <em>*Us*-tyme</em>!";
           } else {
             proclamationEl.innerHTML =
-              "Püübims! 'Tis still " + displayDays + " days until <em>Us</em>-tyme!";
+              "Püübims! 'Tis still<br> " + displayDays + " dayseseses until<br> <em>*Us*-tyme</em>!";
           }
         }
 
